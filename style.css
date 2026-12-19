@@ -1,0 +1,137 @@
+* {box-sizing: border-box; margin: 0; padding: 0;}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+}
+.app{
+    background-color: #fff;
+    width: 100%;
+    max-width: 480px;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    align-self: flex-start;
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+.input-row{
+    display: flex;
+    gap: 8px;
+}
+input{
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+button{
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #fff;
+    cursor: pointer;
+    font-size: 15px;
+}
+button:hover{
+    background: #1d4ed8;
+}
+.filters{
+    display: flex;
+    gap: 8px;
+    margin-top: 16px 0;
+}
+.filter{
+    background: #e2e8f0;
+    color: #334155;
+    flex: 1;
+}
+.filter:hover{
+    background: #cbd5e1;
+}
+.filter.active{
+    background: #2563eb;
+    color: #fff;
+}
+ul{
+    list-style: none;
+}
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+li span{
+    cursor: pointer;
+    flex: 1;
+    word-break: break-word;
+}
+li.done span{
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+.delete{
+    background: transparent;
+    color: #ef4444;
+    padding: 4px 8px;
+}
+.delete:hover{
+    background: #fee2e2;
+}
+#count{
+    margin-top: 14px;
+    color: #64748b;
+    font-size: 14px;
+    text-align: center;
+}
+.link-btn{
+    background: transparent;
+    color: #2563eb;
+    padding: 6px 10px;
+}
+.link-btn:hover{
+    background: #eff6ff;
+}
+#history-toggle{
+    display: block;
+    margin: 12px auto 0;
+}
+#history-panel{
+    margin-top: 16px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 12px;
+}
+#history-panel[hidden]{
+    display: none;
+}
+.history-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.history-head h2{
+    font-size: 18px;
+    color: #1e293b;
+}
+#history-list li{
+    display:block;
+    font-size: 14px;
+    color: #475569;
+    padding: 8px 0;
+}
+#history-list time{
+    display: block;
+    font-size: 12px;
+    color: #94a3b8;
+    cursor: default;
+}
