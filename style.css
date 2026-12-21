@@ -47,7 +47,7 @@ button:hover{
 .filters{
     display: flex;
     gap: 8px;
-    margin-top: 16px 0;
+    margin: 16px 0;
 }
 .filter{
     background: #e2e8f0;
@@ -114,12 +114,12 @@ li.done span{
 #history-panel[hidden]{
     display: none;
 }
-.history-head{
+.history-header{
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-.history-head h2{
+.history-header h2{
     font-size: 18px;
     color: #1e293b;
 }
@@ -129,7 +129,7 @@ li.done span{
     color: #475569;
     padding: 8px 0;
 }
-#history-list time{
+#history-list .time{
     display: block;
     font-size: 12px;
     color: #94a3b8;
